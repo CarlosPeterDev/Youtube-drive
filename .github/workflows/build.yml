@@ -36,6 +36,8 @@ jobs:
           mkdir -p $SRC/kotlin/com/carlospeter/ytdrive
           cp -r native/kotlin/. $SRC/kotlin/com/carlospeter/ytdrive/
           cp native/AndroidManifest.xml $SRC/AndroidManifest.xml
+          rm -f $SRC/res/mipmap-*/ic_launcher.png
+          cp -r native/res/. $SRC/res/
           cat >> android/app/build.gradle.kts <<'GRADLE'
 
           android {
