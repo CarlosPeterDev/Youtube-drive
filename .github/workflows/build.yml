@@ -30,7 +30,7 @@ jobs:
           rm -rf build_test
           flutter create --platforms=android --org com.carlospeter --project-name ytdrive .
           git checkout -- lib/main.dart pubspec.yaml README.md
-          rm -rf test
+          rm -rf test analysis_options.yaml
           SRC=android/app/src/main
           rm -rf $SRC/kotlin/com/carlospeter/ytdrive
           mkdir -p $SRC/kotlin/com/carlospeter/ytdrive
